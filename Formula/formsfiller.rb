@@ -5,13 +5,13 @@
 class Formsfiller < Formula
   desc "Generate various ATF eForms PDFs using templated data to save time and effort"
   homepage "https://scienceguns.com"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ScienceGuns/FormsFiller/releases/download/0.2.0/formsfiller_0.2.0_darwin_arm64.tar.gz"
-      sha256 "2c93c081afb88e3ad0ac7dbfd55848ac26234494fd7b60a1d2bd807abba92149"
+      url "https://github.com/ScienceGuns/FormsFiller/releases/download/0.2.1/formsfiller_0.2.1_darwin_arm64.tar.gz"
+      sha256 "6f46b35fed9d7779327384bb3ea36a46194195e8bdb147358315f875e5b55a7a"
 
       define_method(:install) do
         bin.install "formsfiller"
@@ -21,8 +21,8 @@ class Formsfiller < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ScienceGuns/FormsFiller/releases/download/0.2.0/formsfiller_0.2.0_linux_amd64.tar.gz"
-      sha256 "0030d6120b52066dbc97358d2af629cefa8abbcc14ce2793cf68aa4c33b6a94f"
+      url "https://github.com/ScienceGuns/FormsFiller/releases/download/0.2.1/formsfiller_0.2.1_linux_amd64.tar.gz"
+      sha256 "6666a61cb58ebe675a0d01ba279d11034696f0eb2156717e524297e7442168db"
       define_method(:install) do
         bin.install "formsfiller"
       end
